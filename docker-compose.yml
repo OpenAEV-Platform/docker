@@ -266,6 +266,20 @@ services:
       openaev:
         condition: service_healthy
     restart: always
+  collector-scenarios:
+    image: openaev/collector-scenarios:latest
+    environment:
+      - OPENAEV_URL=http://openaev:8080
+      - OPENAEV_TOKEN=${OPENAEV_ADMIN_TOKEN}
+      - COLLECTOR_ID=${COLLECTOR_SCENARIOS_ID} # Valid UUIDv4
+      - "COLLECTOR_NAME=OpenAEV Scenarios"
+      - COLLECTOR_LOG_LEVEL=info
+      - SCENARIOS_DRY_RUN=false
+      - SCENARIOS_GITHUB_TOKEN=${COLLECTOR_SCENARIOS_GITHUB_TOKEN}
+    depends_on:
+      openaev:
+        condition: service_healthy
+    restart: always
 
   ###########################
   # OPENAEV INJECTORS       #
