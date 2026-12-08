@@ -1,6 +1,9 @@
-# OpenAEV Docker Deployment
+> [!WARNING]
+> ## This repository is deprecated
+>
+> It is no longer maintained. Use [XTM Platform for Docker](https://github.com/FiligranHQ/xtm-docker) instead.
 
-> **Deprecated.** This repository is no longer maintained. Use [XTM Platform for Docker](https://github.com/FiligranHQ/xtm-docker) instead.
+# OpenAEV Docker Deployment
 
 Welcome to the OpenAEV Docker deployment guide! This guide provides resources and information to help you deploy and
 manage OpenAEV using Docker.
